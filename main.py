@@ -6,7 +6,7 @@ def fizz_buzz_mini(n):
     # if is divisible by 3
     elif n%3 == 0: return 'Fizz'
     # if is not divisible by either 3 or 5
-    return n
+    return str(n)
 
 if __name__ == '__main__':
     print(fizz_buzz_mini(3))
